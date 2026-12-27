@@ -60,7 +60,7 @@ public final class Time {
 
     builtin_interfaces.msg.Time msgTime = new builtin_interfaces.msg.Time();
     msgTime.setSec((int) TimeUnit.SECONDS.convert(rclTime, TimeUnit.NANOSECONDS));
-    msgTime.setNanosec((int) rclTime % (1000 * 1000 * 1000));
+    msgTime.setNanosec((int) (rclTime % (1000 * 1000 * 1000)));
     return msgTime;
   }
 
